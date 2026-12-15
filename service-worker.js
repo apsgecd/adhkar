@@ -1,4 +1,4 @@
-const CACHE_NAME = "adhkar-v7";
+const CACHE_NAME = "adhkar-v19";
 const ASSETS = [
     "./",
     "index.html",
