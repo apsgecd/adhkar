@@ -10,6 +10,7 @@ const ASSETS = [
     "kahf.mp3",
     "click.mp3",
     "longclick.mp3",
+    "protection-dua.mp3",
     "yaseen.txt",
     "kahf.txt",
     "99names.txt",
